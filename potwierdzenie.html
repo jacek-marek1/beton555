@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zamówienie przyjęte – Beton555.com (prototyp)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__group">
+      <a class="topbar__strong" href="tel:+48518961321">+48 518 961 321</a>
+      <a href="mailto:info@beton555.com">info@beton555.com</a>
+      <span class="topbar__muted">Pon.-Pt. 08:00-16:30</span>
+    </div>
+    <div class="topbar__group">
+      <a href="#">Zaloguj się</a>
+      <a href="#">Załóż konto: indywidualne rabaty</a>
+      <span>PL</span>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="header__logo" href="index.html" aria-label="Beton555.com – strona główna">
+      <img src="https://beton555.com/images/logo/logo-resize.jpg" alt="Beton555.com" width="415" height="90">
+    </a>
+    <form class="search" role="search" action="lista.html">
+      <label class="visually-hidden" for="q">Szukaj w sklepie</label>
+      <input class="search__input" id="q" name="q" type="search" placeholder="Czego szukasz? Np. szlifierka planetarna, pad diamentowy">
+      <button class="btn btn--primary search__btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        Szukaj
+      </button>
+    </form>
+    <nav class="header__actions" aria-label="Konto i koszyk">
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Konto
+      </a>
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>Porównaj
+      </a>
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Ulubione
+      </a>
+      <a class="header__action header__cart" href="koszyk.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="header__cart-count" data-cart-count>0</span>
+        <span class="header__cart-meta"><span>Koszyk</span><span class="header__cart-sum" data-cart-sum>0,00 zł netto</span></span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Menu główne">
+  <div class="container nav__inner">
+    <a class="btn btn--primary nav__products" href="lista.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      Produkty
+    </a>
+    <a class="nav__link" href="index.html#rozwiazania">Rozwiązania <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Producenci <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Serwis &amp; Naprawa <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Szkolenia</a>
+    <a class="nav__link" href="index.html#start50">Program START 50%</a>
+    <a class="nav__link" href="#">Dla klienta <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#kontakt">Kontakty</a>
+  </div>
+</nav>
+
+<main>
+  <div class="container cartpage">
+    <div class="done">
+      <div class="done__icon"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 12 5 5 9-10"/></svg></div>
+      <h1 class="h1">Dziękujemy, zamówienie przyjęte</h1>
+      <p class="muted">Numer zamówienia: <strong data-order>B555-[demo]</strong>. Potwierdzenie wysłaliśmy na e-mail.</p>
+      <ol class="done__next">
+        <li><strong>Weryfikacja START 50%</strong><span>Sprawdzimy firmę po NIP i potwierdzimy kwotę pierwszej wpłaty. <span class="ph">[czas weryfikacji]</span></span></li>
+        <li><strong>Wycena transportu</strong><span>Doradca zadzwoni z kosztem i terminem dostawy paletowej w ciągu <span class="ph">[24 h]</span>.</span></li>
+        <li><strong>Wysyłka i faktura</strong><span>Po zaksięgowaniu pierwszej wpłaty wysyłamy maszynę i fakturę VAT.</span></li>
+      </ol>
+      <p class="done__contact">Pytania? Dział handlowy: <strong>+48 518 961 321</strong> · info@beton555.com · Pon.-Pt. 08:00-16:30</p>
+      <a class="btn btn--primary" href="index.html">Wróć do sklepu</a>
+    </div>
+  </div>
+</main>
+
+<!-- ========== STOPKA ========== -->
+<section class="newsletter" aria-label="Newsletter">
+  <div class="container newsletter__inner">
+    <div>
+      <p class="newsletter__title">Newsletter: promocje i nowości</p>
+      <p class="newsletter__text">Zgoda na przetwarzanie danych w celu wysyłki newslettera. <a href="#"><u>Szczegóły</u></a></p>
+    </div>
+    <form class="newsletter__form" onsubmit="return false">
+      <label class="visually-hidden" for="nl">Twój adres e-mail</label>
+      <input class="search__input" id="nl" type="email" placeholder="Twój adres e-mail">
+      <button class="btn btn--primary search__btn" type="submit">Zapisz się</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer" id="kontakt">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="https://beton555.com/images/logo/logo-resize.jpg" alt="Beton555.com" width="415" height="90">
+      <p>Lavina Sp. z o.o.: sprzęt, technologie i wsparcie dla posadzek betonowych.</p>
+    </div>
+    <div>
+      <p class="footer__title">Sklep</p>
+      <ul class="footer__list">
+        <li><a href="lista.html">Wszystkie kategorie</a></li>
+        <li><a href="#">Producenci</a></li>
+        <li><a href="#">555 Wyprzedaż</a></li>
+        <li><a href="index.html#start50">Program START 50%</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__title">Informacje</p>
+      <ul class="footer__list">
+        <li><a href="#">Dostawa i płatność</a></li>
+        <li><a href="#">Serwis i naprawa</a></li>
+        <li><a href="#">Szkolenia i seminaria</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Regulamin</a></li>
+        <li><a href="#">Polityka prywatności</a></li>
+      </ul>
+    </div>
+    <div class="footer__contact">
+      <p class="footer__title">Kontakt</p>
+      <ul class="footer__list">
+        <li><strong><a href="tel:+48518961321">+48 518 961 321</a></strong></li>
+        <li><a href="mailto:info@beton555.com">info@beton555.com</a></li>
+        <li>Pon.-Pt. 08:00-16:30</li>
+        <li>Lavina Sp. z o.o.<br>ul. Parowcowa 4B, 02-445 Warszawa<br>NIP: 522-30-11-204</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© Lavina Sp. z o.o. · lavinaeco.com · suprashine.eu</span>
+    <span>Prototyp do prezentacji, nie jest działającym sklepem</span>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+<script src="assets/koszyk.js"></script>
+</body>
+</html>

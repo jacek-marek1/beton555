@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beton555.com – sprzęt i chemia do posadzek betonowych (prototyp)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__group">
+      <a class="topbar__strong" href="tel:+48518961321">+48 518 961 321</a>
+      <a href="mailto:info@beton555.com">info@beton555.com</a>
+      <span class="topbar__muted">Pon.-Pt. 08:00-16:30</span>
+    </div>
+    <div class="topbar__group">
+      <a href="#">Zaloguj się</a>
+      <a href="#">Załóż konto: indywidualne rabaty</a>
+      <span>PL</span>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="header__logo" href="index.html" aria-label="Beton555.com – strona główna">
+      <img src="https://beton555.com/images/logo/logo-resize.jpg" alt="Beton555.com" width="415" height="90">
+    </a>
+    <form class="search" role="search" action="lista.html">
+      <label class="visually-hidden" for="q">Szukaj w sklepie</label>
+      <input class="search__input" id="q" name="q" type="search" placeholder="Czego szukasz? Np. szlifierka planetarna, pad diamentowy">
+      <button class="btn btn--primary search__btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        Szukaj
+      </button>
+    </form>
+    <nav class="header__actions" aria-label="Konto i koszyk">
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Konto
+      </a>
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>Porównaj
+      </a>
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Ulubione
+      </a>
+      <a class="header__action header__cart" href="koszyk.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="header__cart-count" data-cart-count>0</span>
+        <span class="header__cart-meta"><span>Koszyk</span><span class="header__cart-sum" data-cart-sum>0,00 zł netto</span></span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Menu główne">
+  <div class="container nav__inner">
+    <a class="btn btn--primary nav__products" href="lista.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      Produkty
+    </a>
+    <a class="nav__link" href="#rozwiazania">Rozwiązania <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Producenci <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Serwis &amp; Naprawa <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Szkolenia</a>
+    <a class="nav__link" href="#start50">Program START 50%</a>
+    <a class="nav__link" href="#">Dla klienta <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#kontakt">Kontakty</a>
+  </div>
+</nav>
+
+<main>
+  <!-- ========== HERO ========== -->
+  <section class="hero" style="background-image: url('https://beton555.com/images/blog/IMG_7460.jpeg');">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow">Lavina · od ponad 15 lat z wykonawcami</p>
+        <h1 class="h1 h1--hero">Sprzęt i chemia do posadzek betonowych</h1>
+        <p class="hero__lead">Maszyny, narzędzia diamentowe i środki do szlifowania, polerowania i pielęgnacji betonu. Pomagamy dobrać rozwiązanie do konkretnego zadania i serwisujemy sprzęt w Warszawie.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="lista.html">Zobacz maszyny</a>
+          <a class="btn btn--ghost-light" href="#kategorie">Chemia i narzędzia</a>
+        </div>
+      </div>
+      <span class="hero__photo-note ph">[docelowo zdjęcie stockowe / z sesji]</span>
+    </div>
+  </section>
+
+  <!-- Pasek korzyści -->
+  <section class="usp" aria-label="Dlaczego Beton555">
+    <ul class="container usp__list">
+      <li><div class="usp__item">
+        <span class="usp__icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg></span>
+        <span><span class="usp__title">2 lata gwarancji</span><br><span class="usp__text">na wszystkie szlifierki do posadzek kupione u nas</span></span></div>
+      </li>
+      <li>
+        <a class="usp__item usp__item--link" href="#start50">
+          <span class="usp__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 19 14-14"/><circle cx="7" cy="7" r="2.2"/><circle cx="17" cy="17" r="2.2"/></svg></span>
+          <span><span class="usp__title">Program START 50%</span><br><span class="usp__text">połowa przy odbiorze, reszta po 60 dniach</span></span>
+        </a>
+      </li>
+      <li><div class="usp__item">
+        <span class="usp__icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 8l11 5 9-4.1V15h2V8L12 3Zm-6 9.2V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.8l-6 2.7-6-2.7Z"/></svg></span>
+        <span><span class="usp__title">Szkolenia i pokazy</span><br><span class="usp__text">3-4 razy w roku w Warszawie, próby na obiektach</span></span></div>
+      </li>
+      <li><div class="usp__item">
+        <span class="usp__icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.7 18.6 13 9.9a5.5 5.5 0 0 0-7.1-7L9.4 6.4 6.4 9.4 2.9 5.9a5.5 5.5 0 0 0 7 7.1l8.7 8.7a1 1 0 0 0 1.4 0l1.7-1.7a1 1 0 0 0 0-1.4Z"/></svg></span>
+        <span><span class="usp__title">Serwis i doradztwo</span><br><span class="usp__text">obsługa serwisowa i dobór technologii</span></span></div>
+      </li>
+    </ul>
+  </section>
+
+
+  <!-- Kategorie (V3, U8) -->
+  <section class="section" id="kategorie">
+    <div class="container">
+      <div class="section__head">
+        <div><h2 class="h2">Kategorie produktów</h2><p class="section__lead">Maszyny, narzędzia i chemia do każdego etapu pracy z posadzką.</p></div>
+        <a class="link section__more" href="lista.html">Wszystkie kategorie (18) <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="cats"><a class="cat" href="lista.html"><img class="cat__icon" src="https://beton555.com/images/categories/7f6c17649593955173ad82053229482f.jpg" alt=""><span class="cat__name">Szlifierki, polerki, szorowarki</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cat" href="#"><img class="cat__icon" src="https://beton555.com/images/categories/17967a96ee3330be8b6a3285a058c44f.jpg" alt=""><span class="cat__name">Zacieraczki, dyski, łopatki</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cat" href="#"><img class="cat__icon" src="https://beton555.com/images/categories/316111e6ece0c24425f4451c94cacb11.jpg" alt=""><span class="cat__name">Frezarki, nacinarki, akcesoria</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cat" href="#"><img class="cat__icon" src="https://beton555.com/images/categories/b1d808016d8dda5ed8b6f3fc101d047d.jpg" alt=""><span class="cat__name">Śrutownice, akcesoria</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cat" href="#"><img class="cat__icon" src="https://beton555.com/images/categories/e298df1e1a56dc37d1a9902f1329e196.jpg" alt=""><span class="cat__name">Odkurzacze przemysłowe, separatory</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cat" href="#"><img class="cat__icon" src="https://beton555.com/images/categories/b57c5d8b19582bf31f5d7f3502291a7c.jpg" alt=""><span class="cat__name">Narzędzia do szlifierek, polerek</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cat" href="#"><img class="cat__icon" src="https://beton555.com/images/categories/5eec57bcdb1313e42c266faf1b49bf71.jpg" alt=""><span class="cat__name">Pady diamentowe, siatki</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="cat" href="#"><img class="cat__icon" src="https://beton555.com/images/categories/0a8dbc3a6f20b986bb4d9d18b78bfde0.jpg" alt=""><span class="cat__name">Krzemiany, impregnaty, barwniki</span><svg class="cat__go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+
+  <!-- START 50% (U1, V3) -->
+  <section class="start" id="start50">
+    <div class="container start__inner">
+      <div>
+        <p class="eyebrow" style="color:#fff;opacity:.8">Program START 50%</p>
+        <h2 class="h2 start__title">Kup maszynę, płacąc dziś <em>połowę</em></h2>
+        <p class="start__lead">Wybrane szlifierki, odkurzacze przemysłowe, zacieraczki, chemia i inne produkty. Pozostałe 50% zapłacisz po 60 dniach, a sprzętem możesz pracować od razu.</p>
+        <div class="start__facts"><span class="start__fact">Bez leasingu i kredytu</span><span class="start__fact">Weryfikacja po NIP firmy</span><span class="start__fact">Minimum formalności</span></div>
+        <div class="start__actions"><a class="btn btn--primary" href="lista.html?start50=1">Maszyny w programie</a><a class="btn btn--ghost-light" href="#">Jak to działa</a></div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step__num">1</div><p class="step__title">Wybierasz produkt</p><p class="step__text">Szukaj oznaczenia START 50% na karcie produktu.</p></div>
+        <div class="step"><div class="step__num">2</div><p class="step__title">Płacisz 50%</p><p class="step__text">Przy zamówieniu wybierasz płatność START 50% i podajesz NIP.</p></div>
+        <div class="step"><div class="step__num">3</div><p class="step__title">Resztę po 60 dniach</p><p class="step__text">Odbierasz sprzęt, pracujesz, drugą połowę płacisz po 60 dniach.</p></div>
+        <div class="start__example">
+          <img src="https://beton555.com/images/full/6631b8a9c23536aabc69588a1122138f.jpg" alt="">
+          <div><p class="start__example-name">Przykład: TQ Grind A5-L34</p><strong>48 300,00 zł netto</strong></div>
+          <div class="start__split"><div>Dziś<strong>24 150,00 zł</strong></div><div>Po 60 dniach<strong>24 150,00 zł</strong></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wyróżnione maszyny (U7) -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div><h2 class="h2">Wyróżnione maszyny</h2><p class="section__lead">Najważniejsze parametry od razu na karcie, ceny netto i brutto.</p></div>
+        <a class="link section__more" href="lista.html">Zobacz wszystkie szlifierki <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="products"><article class="pcard" data-id="p767" data-brand="TQ Grind" data-power="el" data-ctrl="Pilot" data-dia="835" data-net="48300.0" data-s50="1">
+  <div class="pcard__media"><img src="https://beton555.com/images/full/6631b8a9c23536aabc69588a1122138f.jpg" alt="Szlifierka TQ Grind A5-L34 elektryczna, zdalnie sterowana" loading="lazy"><span class="badge pcard__badge">START 50%</span></div>
+  <p class="pcard__cat">Szlifierki planetarne (pilot)</p>
+  <h3 class="pcard__name"><a href="produkt.html">Szlifierka TQ Grind A5-L34 elektryczna, zdalnie sterowana</a></h3>
+  <div class="pcard__specs"><span class="spec">18,5 kW</span><span class="spec">Ø 835 mm</span><span class="spec">380 V</span></div>
+  <div class="pcard__price"><div class="price__old">58 650,00 zł netto</div><div class="price__net price__net--sale">48 300,00 zł <span class="price__unit">netto</span></div><div class="price__gross">59 409,00 zł brutto</div><div class="price__omnibus">Najniższa cena z 30 dni przed obniżką: <span class="ph">[do potwierdzenia]</span></div><div class="pcard__s50">START 50%: dziś <strong>24 150,00 zł</strong> netto, reszta za 60 dni</div></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p767">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+</article><article class="pcard" data-id="p342" data-brand="Lavina" data-power="gas" data-ctrl="Pchana" data-dia="965" data-net="68645.0" data-s50="1">
+  <div class="pcard__media"><img src="https://beton555.com/images/full/6c35204ed1e8d5a7b1e3a099bbf75eae.jpg" alt="LAVINA B36G-S, szlifierka" loading="lazy"><span class="badge pcard__badge">START 50%</span></div>
+  <p class="pcard__cat">Polerki wysokoobrotowe, pady i akcesoria</p>
+  <h3 class="pcard__name"><a href="produkt.html">LAVINA B36G-S, szlifierka</a></h3>
+  <div class="pcard__specs"><span class="spec">13,3 kW</span><span class="spec">Ø 965 mm</span><span class="spec">Propan</span></div>
+  <div class="pcard__price"><div class="price__net">68 645,00 zł <span class="price__unit">netto</span></div><div class="price__gross">84 433,35 zł brutto</div><div class="pcard__s50">START 50%: dziś <strong>34 322,50 zł</strong> netto, reszta za 60 dni</div></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p342">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+</article><article class="pcard" data-id="p714" data-brand="Lavina" data-power="" data-ctrl="" data-dia="673" data-net="66725.0" data-s50="1">
+  <div class="pcard__media"><img src="https://beton555.com/images/full/6eb92895b4591d5f611fa9994527bb9b.jpg" alt="Lavina 25LES7 szlifierka planetarna" loading="lazy"><span class="badge pcard__badge">START 50%</span></div>
+  <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
+  <h3 class="pcard__name"><a href="produkt.html">Lavina 25LES7 szlifierka planetarna</a></h3>
+  <div class="pcard__specs"><span class="spec">11 kW</span><span class="spec">Ø 673 mm</span><span class="spec spec--na" title="brak danych w sklepie">—</span></div>
+  <div class="pcard__price"><div class="price__net">66 725,00 zł <span class="price__unit">netto</span></div><div class="price__gross">82 071,75 zł brutto</div><div class="pcard__s50">START 50%: dziś <strong>33 362,50 zł</strong> netto, reszta za 60 dni</div></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p714">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+</article><article class="pcard" data-id="p699" data-brand="Lavina" data-power="el" data-ctrl="Pchana" data-dia="760" data-net="78436.56" data-s50="0">
+  <div class="pcard__media"><img src="https://beton555.com/images/full/482bbcb5989b0d2b92e909dff7671663.jpg" alt="Lavina 30ES7, szlifierka planetarna" loading="lazy"></div>
+  <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
+  <h3 class="pcard__name"><a href="produkt.html">Lavina 30ES7, szlifierka planetarna</a></h3>
+  <div class="pcard__specs"><span class="spec">11 kW</span><span class="spec">Ø 760 mm</span><span class="spec">400 V</span></div>
+  <div class="pcard__price"><div class="price__net">78 436,56 zł <span class="price__unit">netto</span></div><div class="price__gross">96 476,97 zł brutto</div></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p699">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+</article></div>
+    </div>
+  </section>
+
+  <!-- Rozwiązania -->
+  <section class="section section--surface" id="rozwiazania">
+    <div class="container">
+      <div class="section__head"><div><h2 class="h2">Szukasz rozwiązania do konkretnego zadania?</h2><p class="section__lead">Dobierzemy maszyny, narzędzia i chemię do technologii, którą realizujesz.</p></div></div>
+      <div class="solutions"><div class="solution"><h3 class="solution__title">Obróbka powierzchni</h3><ul class="solution__list"><li><a href="#">Zdzieranie kleju i żywicy</a></li><li><a href="#">Beton polerowany Lavina Floor</a></li><li><a href="#">Beton polerowany Lavina ECO</a></li><li><a href="#">Trowel Shine</a></li><li><a href="#">Groszkowanie</a></li><li><a href="#">Szlifowanie mleczka</a></li><li><a href="#">Renowacja marmuru i granitu</a></li><li><a href="#">Naprawa i uzupełnianie ubytków</a></li></ul></div><div class="solution"><h3 class="solution__title">Czyszczenie posadzek przemysłowych</h3><ul class="solution__list"><li><a href="#">Mycie posadzek padem diamentowym</a></li><li><a href="#">Mycie i czyszczenie posadzek szorowarką</a></li><li><a href="#">Lavina ECO dogłębne czyszczenie, polerowanie betonu</a></li><li><a href="#">Mycie posadzek betonowych przemysłowych</a></li></ul></div><div class="solution"><h3 class="solution__title">Posadzkarstwo betonowe</h3><ul class="solution__list"><li><a href="#">Posadzka betonowa zacierana</a></li><li><a href="#">Impregnacja i curing świeżego betonu</a></li><li><a href="#">Szlifowanie mleczka pod żywice</a></li><li><a href="#">Czyszczenie pobudowlane posadzki betonowej</a></li><li><a href="#">Posadzka betonowa bezpyłowa</a></li><li><a href="#">Naprawa i uzupełnianie ubytków</a></li><li><a href="#">Uzupełnianie dylatacji</a></li></ul></div></div>
+    </div>
+  </section>
+
+  <!-- O nas -->
+  <section class="section">
+    <div class="container about">
+      <img class="about__img" src="https://beton555.com/images/blog/IMG_7206-1.jpg" alt="Maszyna do posadzek w hali" loading="lazy">
+      <div>
+        <p class="eyebrow">O nas</p>
+        <h2 class="h2" style="margin-top:10px">Lavina Sp. z o.o.: sprzęt, technologie i wsparcie</h2>
+        <p class="about__text">Od ponad 15 lat dostarczamy sprzęt i środki chemiczne do szlifowania, polerowania, renowacji i pielęgnacji posadzek betonowych. Doradzamy wykonawcom i pomagamy dobierać rozwiązania do konkretnych zadań. Priorytetem jest dla nas bliska współpraca, wsparcie technologiczne oraz szybki i skuteczny serwis.</p>
+        <div class="about__actions"><a class="btn btn--outline" href="#">Więcej o nas</a><a class="btn btn--outline" href="#kontakt">Kontakt z doradcą</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== STOPKA ========== -->
+<section class="newsletter" aria-label="Newsletter">
+  <div class="container newsletter__inner">
+    <div>
+      <p class="newsletter__title">Newsletter: promocje i nowości</p>
+      <p class="newsletter__text">Zgoda na przetwarzanie danych w celu wysyłki newslettera. <a href="#"><u>Szczegóły</u></a></p>
+    </div>
+    <form class="newsletter__form" onsubmit="return false">
+      <label class="visually-hidden" for="nl">Twój adres e-mail</label>
+      <input class="search__input" id="nl" type="email" placeholder="Twój adres e-mail">
+      <button class="btn btn--primary search__btn" type="submit">Zapisz się</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer" id="kontakt">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="https://beton555.com/images/logo/logo-resize.jpg" alt="Beton555.com" width="415" height="90">
+      <p>Lavina Sp. z o.o.: sprzęt, technologie i wsparcie dla posadzek betonowych.</p>
+    </div>
+    <div>
+      <p class="footer__title">Sklep</p>
+      <ul class="footer__list">
+        <li><a href="lista.html">Wszystkie kategorie</a></li>
+        <li><a href="#">Producenci</a></li>
+        <li><a href="#">555 Wyprzedaż</a></li>
+        <li><a href="#start50">Program START 50%</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__title">Informacje</p>
+      <ul class="footer__list">
+        <li><a href="#">Dostawa i płatność</a></li>
+        <li><a href="#">Serwis i naprawa</a></li>
+        <li><a href="#">Szkolenia i seminaria</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Regulamin</a></li>
+        <li><a href="#">Polityka prywatności</a></li>
+      </ul>
+    </div>
+    <div class="footer__contact">
+      <p class="footer__title">Kontakt</p>
+      <ul class="footer__list">
+        <li><strong><a href="tel:+48518961321">+48 518 961 321</a></strong></li>
+        <li><a href="mailto:info@beton555.com">info@beton555.com</a></li>
+        <li>Pon.-Pt. 08:00-16:30</li>
+        <li>Lavina Sp. z o.o.<br>ul. Parowcowa 4B, 02-445 Warszawa<br>NIP: 522-30-11-204</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© Lavina Sp. z o.o. · lavinaeco.com · suprashine.eu</span>
+    <span>Prototyp do prezentacji, nie jest działającym sklepem</span>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
