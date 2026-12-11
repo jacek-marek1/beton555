@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koszyk – Beton555.com (prototyp)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__group">
+      <a class="topbar__strong" href="tel:+48518961321">+48 518 961 321</a>
+      <a href="mailto:info@beton555.com">info@beton555.com</a>
+      <span class="topbar__muted">Pon.-Pt. 08:00-16:30</span>
+    </div>
+    <div class="topbar__group">
+      <a href="#">Zaloguj się</a>
+      <a href="#">Załóż konto: indywidualne rabaty</a>
+      <span>PL</span>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="header__logo" href="index.html" aria-label="Beton555.com – strona główna">
+      <img src="https://beton555.com/images/logo/logo-resize.jpg" alt="Beton555.com" width="415" height="90">
+    </a>
+    <form class="search" role="search" action="lista.html">
+      <label class="visually-hidden" for="q">Szukaj w sklepie</label>
+      <input class="search__input" id="q" name="q" type="search" placeholder="Czego szukasz? Np. szlifierka planetarna, pad diamentowy">
+      <button class="btn btn--primary search__btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        Szukaj
+      </button>
+    </form>
+    <nav class="header__actions" aria-label="Konto i koszyk">
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Konto
+      </a>
+      <a class="header__action header__cmp" href="porownaj.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>Porównaj<span class="header__badge" data-cmp-count hidden>0</span></a>
+      <a class="header__action" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Ulubione
+      </a>
+      <a class="header__action header__cart" href="koszyk.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="header__cart-count" data-cart-count>0</span>
+        <span class="header__cart-meta"><span>Koszyk</span><span class="header__cart-sum" data-cart-sum>0,00 zł netto</span></span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Menu główne">
+  <div class="container nav__inner">
+    <div class="megamenu" data-megamenu>
+      <button class="btn btn--primary nav__products" type="button" aria-expanded="false" aria-controls="megamenu-list">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      Produkty
+    </button>
+      <ul class="megamenu__list" id="megamenu-list"><li><a href="#"><img src="https://beton555.com/images/categories/351806d995c6e8e49b43160aef48d3eb.jpg" alt="" width="32" height="32">555 Wynajem maszyn</a></li><li><a href="lista.html"><img src="https://beton555.com/images/categories/7f6c17649593955173ad82053229482f.jpg" alt="" width="32" height="32">Szlifierki, polerki, szorowarki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/17967a96ee3330be8b6a3285a058c44f.jpg" alt="" width="32" height="32">Zacieraczki, dyski, łopatki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/96f06102b08dfd2a6cd492ff82b5bc8b.jpg" alt="" width="32" height="32">Szlifowanie i polerowanie zacieraczką</a></li><li><a href="#"><img src="https://beton555.com/images/categories/316111e6ece0c24425f4451c94cacb11.jpg" alt="" width="32" height="32">Frezarki, nacinarki, akcesoria</a></li><li><a href="#"><img src="https://beton555.com/images/categories/b1d808016d8dda5ed8b6f3fc101d047d.jpg" alt="" width="32" height="32">Śrutownice, akcesoria</a></li><li><a href="#"><img src="https://beton555.com/images/categories/34efa120b33b6ec780cfcbba711b2033.jpg" alt="" width="32" height="32">Odkurzacze dla śrutownic</a></li><li><a href="#"><img src="https://beton555.com/images/categories/7bfa666711f9fb999b846bafc06feeb9.jpg" alt="" width="32" height="32">Zrywarki, akcesoria</a></li><li><a href="#"><img src="https://beton555.com/images/categories/e298df1e1a56dc37d1a9902f1329e196.jpg" alt="" width="32" height="32">Odkurzacze przemysłowe, separatory</a></li><li><a href="#"><img src="https://beton555.com/images/categories/8c5916897f57de395dddb68412ec45ee.jpg" alt="" width="32" height="32">Urządzenia + odkurzacze</a></li><li><a href="#"><img src="https://beton555.com/images/categories/b57c5d8b19582bf31f5d7f3502291a7c.jpg" alt="" width="32" height="32">Narzędzia do szlifierek, polerek</a></li><li><a href="#"><img src="https://beton555.com/images/categories/5eec57bcdb1313e42c266faf1b49bf71.jpg" alt="" width="32" height="32">Pady diamentowe, siatki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/f2e7fe97c1c061e4b693a5008e2a61f8.jpg" alt="" width="32" height="32">Szlifierki ręczne i narzędzia</a></li><li><a href="#"><img src="https://beton555.com/images/categories/0a8dbc3a6f20b986bb4d9d18b78bfde0.jpg" alt="" width="32" height="32">Krzemiany, impregnaty, barwniki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/65194d4013caebf2d2af77c3f9dbf98a.jpg" alt="" width="32" height="32">Cięcie diamentowe posadzki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/6bf92264fc3abda6a33ec6a343f672c6.jpg" alt="" width="32" height="32">Próba w docelowym miejscu</a></li><li><a href="#"><img src="https://beton555.com/images/categories/9a88457ae6fc556cf2207705cf3b4e5b.jpg" alt="" width="32" height="32">555 Wyprzedaż</a></li><li><a href="#"><img src="https://beton555.com/images/categories/f99f1c81f6c30b9b5804d35a09c3f64b.jpg" alt="" width="32" height="32">Seminaria, szkolenia</a></li></ul>
+    </div>
+    <a class="nav__link" href="index.html#rozwiazania">Rozwiązania <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Producenci <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Serwis &amp; Naprawa <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#">Szkolenia</a>
+    <a class="nav__link" href="index.html#start50">Program START 50%</a>
+    <a class="nav__link" href="#">Dla klienta <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
+    <a class="nav__link" href="#kontakt">Kontakty</a>
+  </div>
+</nav>
+
+<main>
+  <div class="container cartpage">
+    <nav class="crumbs"><a href="index.html">Strona główna</a><span>›</span><span>Koszyk</span></nav>
+    <ol class="steps-bar"><li class="is-current">1. Koszyk</li><li>2. Dane i dostawa</li><li>3. Płatność</li></ol>
+    <div class="cart">
+      <section aria-label="Produkty w koszyku">
+        <div class="cart__head"><h1 class="h1">Koszyk</h1><button class="link cart__clear" type="button" data-cart-clear>Wyczyść koszyk</button></div>
+        <div class="cart__list" data-cart-list></div>
+        <p class="cart__empty" data-cart-empty hidden>Koszyk jest pusty. <a class="link" href="lista.html">Zobacz maszyny</a></p>
+        <a class="link cart__back" href="lista.html">‹ Wróć do zakupów</a>
+        <div class="cart__upsell">
+          <h2 class="h3">Często dokupowane do maszyn <span class="ph">[dobór do potwierdzenia]</span></h2>
+          <div class="accs accs--3" data-upsell></div>
+        </div>
+      </section>
+      <aside class="summary" aria-label="Podsumowanie">
+        <h2 class="h3">Podsumowanie</h2>
+        <dl class="summary__rows" data-summary></dl>
+        <div class="summary__s50" data-s50 hidden><span class="badge">START 50%</span><p>Produkty z programu możesz opłacić w połowie teraz, resztę po 60 dniach. Wybierzesz to w kroku płatności.</p></div>
+        <a class="btn btn--primary btn--block summary__cta" href="zamowienie.html">Przejdź do zamówienia</a>
+        <p class="summary__note">Ceny netto dla firm. Fakturę VAT wystawimy na dane z NIP.</p>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<!-- ========== STOPKA ========== -->
+<section class="newsletter" aria-label="Newsletter">
+  <div class="container newsletter__inner">
+    <div>
+      <p class="newsletter__title">Newsletter: promocje i nowości</p>
+      <p class="newsletter__text">Zgoda na przetwarzanie danych w celu wysyłki newslettera. <a href="#"><u>Szczegóły</u></a></p>
+    </div>
+    <form class="newsletter__form" onsubmit="return false">
+      <label class="visually-hidden" for="nl">Twój adres e-mail</label>
+      <input class="search__input" id="nl" type="email" placeholder="Twój adres e-mail">
+      <button class="btn btn--primary search__btn" type="submit">Zapisz się</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer" id="kontakt">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="https://beton555.com/images/logo/logo-resize.jpg" alt="Beton555.com" width="415" height="90">
+      <p>Lavina Sp. z o.o.: sprzęt, technologie i wsparcie dla posadzek betonowych.</p>
+    </div>
+    <div>
+      <p class="footer__title">Sklep</p>
+      <ul class="footer__list">
+        <li><a href="lista.html">Wszystkie kategorie</a></li>
+        <li><a href="#">Producenci</a></li>
+        <li><a href="#">555 Wyprzedaż</a></li>
+        <li><a href="index.html#start50">Program START 50%</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__title">Informacje</p>
+      <ul class="footer__list">
+        <li><a href="#">Dostawa i płatność</a></li>
+        <li><a href="#">Serwis i naprawa</a></li>
+        <li><a href="#">Szkolenia i seminaria</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Regulamin</a></li>
+        <li><a href="#">Polityka prywatności</a></li>
+      </ul>
+    </div>
+    <div class="footer__contact">
+      <p class="footer__title">Kontakt</p>
+      <ul class="footer__list">
+        <li><strong><a href="tel:+48518961321">+48 518 961 321</a></strong></li>
+        <li><a href="mailto:info@beton555.com">info@beton555.com</a></li>
+        <li>Pon.-Pt. 08:00-16:30</li>
+        <li>Lavina Sp. z o.o.<br>ul. Parowcowa 4B, 02-445 Warszawa<br>NIP: 522-30-11-204</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© Lavina Sp. z o.o. · lavinaeco.com · suprashine.eu</span>
+    <span>Prototyp do prezentacji, nie jest działającym sklepem</span>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+<script src="assets/koszyk.js"></script>
+</body>
+</html>
