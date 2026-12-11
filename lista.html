@@ -45,9 +45,8 @@
       <a class="header__action" href="#">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Konto
       </a>
-      <a class="header__action" href="#">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>Porównaj
-      </a>
+      <a class="header__action header__cmp" href="porownaj.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>Porównaj<span class="header__badge" data-cmp-count hidden>0</span></a>
       <a class="header__action" href="#">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Ulubione
       </a>
@@ -62,10 +61,13 @@
 
 <nav class="nav" aria-label="Menu główne">
   <div class="container nav__inner">
-    <a class="btn btn--primary nav__products" href="lista.html">
+    <div class="megamenu" data-megamenu>
+      <button class="btn btn--primary nav__products" type="button" aria-expanded="false" aria-controls="megamenu-list">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       Produkty
-    </a>
+    </button>
+      <ul class="megamenu__list" id="megamenu-list"><li><a href="#"><img src="https://beton555.com/images/categories/351806d995c6e8e49b43160aef48d3eb.jpg" alt="" width="32" height="32">555 Wynajem maszyn</a></li><li><a href="lista.html"><img src="https://beton555.com/images/categories/7f6c17649593955173ad82053229482f.jpg" alt="" width="32" height="32">Szlifierki, polerki, szorowarki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/17967a96ee3330be8b6a3285a058c44f.jpg" alt="" width="32" height="32">Zacieraczki, dyski, łopatki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/96f06102b08dfd2a6cd492ff82b5bc8b.jpg" alt="" width="32" height="32">Szlifowanie i polerowanie zacieraczką</a></li><li><a href="#"><img src="https://beton555.com/images/categories/316111e6ece0c24425f4451c94cacb11.jpg" alt="" width="32" height="32">Frezarki, nacinarki, akcesoria</a></li><li><a href="#"><img src="https://beton555.com/images/categories/b1d808016d8dda5ed8b6f3fc101d047d.jpg" alt="" width="32" height="32">Śrutownice, akcesoria</a></li><li><a href="#"><img src="https://beton555.com/images/categories/34efa120b33b6ec780cfcbba711b2033.jpg" alt="" width="32" height="32">Odkurzacze dla śrutownic</a></li><li><a href="#"><img src="https://beton555.com/images/categories/7bfa666711f9fb999b846bafc06feeb9.jpg" alt="" width="32" height="32">Zrywarki, akcesoria</a></li><li><a href="#"><img src="https://beton555.com/images/categories/e298df1e1a56dc37d1a9902f1329e196.jpg" alt="" width="32" height="32">Odkurzacze przemysłowe, separatory</a></li><li><a href="#"><img src="https://beton555.com/images/categories/8c5916897f57de395dddb68412ec45ee.jpg" alt="" width="32" height="32">Urządzenia + odkurzacze</a></li><li><a href="#"><img src="https://beton555.com/images/categories/b57c5d8b19582bf31f5d7f3502291a7c.jpg" alt="" width="32" height="32">Narzędzia do szlifierek, polerek</a></li><li><a href="#"><img src="https://beton555.com/images/categories/5eec57bcdb1313e42c266faf1b49bf71.jpg" alt="" width="32" height="32">Pady diamentowe, siatki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/f2e7fe97c1c061e4b693a5008e2a61f8.jpg" alt="" width="32" height="32">Szlifierki ręczne i narzędzia</a></li><li><a href="#"><img src="https://beton555.com/images/categories/0a8dbc3a6f20b986bb4d9d18b78bfde0.jpg" alt="" width="32" height="32">Krzemiany, impregnaty, barwniki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/65194d4013caebf2d2af77c3f9dbf98a.jpg" alt="" width="32" height="32">Cięcie diamentowe posadzki</a></li><li><a href="#"><img src="https://beton555.com/images/categories/6bf92264fc3abda6a33ec6a343f672c6.jpg" alt="" width="32" height="32">Próba w docelowym miejscu</a></li><li><a href="#"><img src="https://beton555.com/images/categories/9a88457ae6fc556cf2207705cf3b4e5b.jpg" alt="" width="32" height="32">555 Wyprzedaż</a></li><li><a href="#"><img src="https://beton555.com/images/categories/f99f1c81f6c30b9b5804d35a09c3f64b.jpg" alt="" width="32" height="32">Seminaria, szkolenia</a></li></ul>
+    </div>
     <a class="nav__link" href="index.html#rozwiazania">Rozwiązania <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
     <a class="nav__link" href="#">Producenci <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
     <a class="nav__link" href="#">Serwis &amp; Naprawa <svg class="nav__chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 3.5 3 3 3-3"/></svg></a>
@@ -97,7 +99,7 @@
       </aside>
       <section class="listing__main" aria-label="Produkty">
         <div class="toolbar">
-          <p class="toolbar__count"><strong data-count>11</strong> produktów</p>
+          <p class="toolbar__count">Wyniki: <strong data-count>11</strong></p>
           <div class="toolbar__active" data-active></div>
           <label class="toolbar__sort">Sortuj: <select data-sort><option value="default">Polecane</option><option value="asc">Cena rosnąco</option><option value="desc">Cena malejąco</option></select></label>
         </div>
@@ -107,77 +109,77 @@
   <h3 class="pcard__name"><a href="produkt.html">Szlifierka podwójna planetarna, sterowana pilotem TQ Grind</a></h3>
   <div class="pcard__specs"><span class="spec">15 kW × 2</span><span class="spec">Ø 1400 mm</span><span class="spec">380 V</span></div>
   <div class="pcard__price"><div class="price__net">148 035,00 zł <span class="price__unit">netto</span></div><div class="price__gross">182 083,05 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p745">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p745">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p745"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p466" data-brand="Lavina" data-power="gas" data-ctrl="Samojezdna" data-dia="1828" data-net="142778.0" data-s50="0">
   <div class="pcard__media"><img src="https://beton555.com/images/full/73686af1bb5ba6ad6aaedecd8e58d217.jpg" alt="Lavina LP36 zestaw szlifujący na bazie zacieraczki" loading="lazy"></div>
   <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
   <h3 class="pcard__name"><a href="produkt.html">Lavina LP36 zestaw szlifujący na bazie zacieraczki</a></h3>
   <div class="pcard__specs"><span class="spec">17 kW</span><span class="spec">Ø 2 × 914 mm</span><span class="spec">Propan</span></div>
   <div class="pcard__price"><div class="price__net">142 778,00 zł <span class="price__unit">netto</span></div><div class="price__gross">175 616,94 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p466">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p466">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p466"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p693" data-brand="Lavina" data-power="el" data-ctrl="Samojezdna" data-dia="" data-net="105173.0" data-s50="0">
   <div class="pcard__media"><img src="https://beton555.com/images/full/2f1ec1f0daf9224e9581ec7812e06fcf.jpg" alt="Lavina LP30E" loading="lazy"></div>
   <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
   <h3 class="pcard__name"><a href="produkt.html">Lavina LP30E</a></h3>
   <div class="pcard__specs"><span class="spec">11 kW</span><span class="spec spec--na" title="brak danych w sklepie">—</span><span class="spec">400 V</span></div>
   <div class="pcard__price"><div class="price__net">105 173,00 zł <span class="price__unit">netto</span></div><div class="price__gross">129 362,79 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p693">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p693">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p693"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p767" data-brand="TQ Grind" data-power="el" data-ctrl="Pilot" data-dia="835" data-net="48300.0" data-s50="1">
   <div class="pcard__media"><img src="https://beton555.com/images/full/6631b8a9c23536aabc69588a1122138f.jpg" alt="Szlifierka TQ Grind A5-L34 elektryczna, zdalnie sterowana" loading="lazy"><span class="badge pcard__badge">START 50%</span></div>
   <p class="pcard__cat">Szlifierki planetarne (pilot)</p>
   <h3 class="pcard__name"><a href="produkt.html">Szlifierka TQ Grind A5-L34 elektryczna, zdalnie sterowana</a></h3>
   <div class="pcard__specs"><span class="spec">18,5 kW</span><span class="spec">Ø 835 mm</span><span class="spec">380 V</span></div>
   <div class="pcard__price"><div class="price__old">58 650,00 zł netto</div><div class="price__net price__net--sale">48 300,00 zł <span class="price__unit">netto</span></div><div class="price__gross">59 409,00 zł brutto</div><div class="price__omnibus">Najniższa cena z 30 dni przed obniżką: <span class="ph">[do potwierdzenia]</span></div><div class="pcard__s50">START 50%: dziś <strong>24 150,00 zł</strong> netto, reszta za 60 dni</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p767">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p767">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p809" data-brand="Lavina" data-power="el" data-ctrl="Pilot" data-dia="783" data-net="118000.0" data-s50="0">
   <div class="pcard__media"><img src="https://beton555.com/images/full/026da81547d5b1e2fe299bfd0ea58892.jpg" alt="Szlifierka Lavina L30RS7 elektryczna, zdalnie sterowana" loading="lazy"></div>
   <p class="pcard__cat">Szlifierki planetarne (pilot)</p>
   <h3 class="pcard__name"><a href="produkt.html">Szlifierka Lavina L30RS7 elektryczna, zdalnie sterowana</a></h3>
   <div class="pcard__specs"><span class="spec">11 kW</span><span class="spec">Ø 783 mm</span><span class="spec">380 V</span></div>
   <div class="pcard__price"><div class="price__net">118 000,00 zł <span class="price__unit">netto</span></div><div class="price__gross">145 140,00 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p809">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p809">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p809"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p757" data-brand="Lavina" data-power="el" data-ctrl="Pilot" data-dia="" data-net="132571.0" data-s50="0">
   <div class="pcard__media"><img src="https://beton555.com/images/full/0458d3501c368c3efdbf84bbbe4f8b4a.jpg" alt="Szlifierka Lavina L31RES7 elektryczna, zdalnie sterowana" loading="lazy"></div>
   <p class="pcard__cat">Szlifierki planetarne (pilot)</p>
   <h3 class="pcard__name"><a href="produkt.html">Szlifierka Lavina L31RES7 elektryczna, zdalnie sterowana</a></h3>
   <div class="pcard__specs"><span class="spec">15 kW</span><span class="spec spec--na" title="brak danych w sklepie">—</span><span class="spec">380 V</span></div>
   <div class="pcard__price"><div class="price__net">132 571,00 zł <span class="price__unit">netto</span></div><div class="price__gross">163 062,33 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p757">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p757">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p757"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p778" data-brand="Lavina" data-power="el" data-ctrl="Pilot" data-dia="673" data-net="108750.0" data-s50="0">
   <div class="pcard__media"><img src="https://beton555.com/images/full/cfcdf0de281dbed93865ad9ee1961cf1.jpg" alt="Lavina 25RS7 szlifierka planetarna" loading="lazy"></div>
   <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
   <h3 class="pcard__name"><a href="produkt.html">Lavina 25RS7 szlifierka planetarna</a></h3>
   <div class="pcard__specs"><span class="spec">11 kW</span><span class="spec">Ø 673 mm</span><span class="spec">380 V</span></div>
   <div class="pcard__price"><div class="price__net">108 750,00 zł <span class="price__unit">netto</span></div><div class="price__gross">133 762,50 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p778">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p778">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p778"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p342" data-brand="Lavina" data-power="gas" data-ctrl="Pchana" data-dia="965" data-net="68645.0" data-s50="1">
   <div class="pcard__media"><img src="https://beton555.com/images/full/6c35204ed1e8d5a7b1e3a099bbf75eae.jpg" alt="LAVINA B36G-S, szlifierka" loading="lazy"><span class="badge pcard__badge">START 50%</span></div>
   <p class="pcard__cat">Polerki wysokoobrotowe, pady i akcesoria</p>
   <h3 class="pcard__name"><a href="produkt.html">LAVINA B36G-S, szlifierka</a></h3>
   <div class="pcard__specs"><span class="spec">13,3 kW</span><span class="spec">Ø 965 mm</span><span class="spec">Propan</span></div>
   <div class="pcard__price"><div class="price__net">68 645,00 zł <span class="price__unit">netto</span></div><div class="price__gross">84 433,35 zł brutto</div><div class="pcard__s50">START 50%: dziś <strong>34 322,50 zł</strong> netto, reszta za 60 dni</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p342">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p342">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p342"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p700" data-brand="Lavina" data-power="" data-ctrl="" data-dia="783" data-net="111548.0" data-s50="0">
   <div class="pcard__media"><img src="https://beton555.com/images/full/16b5b4f264f8df8f2b1072760cc9e180.jpg" alt="Lavina L30GKS7, szlifierka planetarna" loading="lazy"></div>
   <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
   <h3 class="pcard__name"><a href="produkt.html">Lavina L30GKS7, szlifierka planetarna</a></h3>
   <div class="pcard__specs"><span class="spec">17,9 kW</span><span class="spec">Ø 783 mm</span><span class="spec spec--na" title="brak danych w sklepie">—</span></div>
   <div class="pcard__price"><div class="price__net">111 548,00 zł <span class="price__unit">netto</span></div><div class="price__gross">137 204,04 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p700">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p700">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p700"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p699" data-brand="Lavina" data-power="el" data-ctrl="Pchana" data-dia="760" data-net="78436.56" data-s50="0">
   <div class="pcard__media"><img src="https://beton555.com/images/full/482bbcb5989b0d2b92e909dff7671663.jpg" alt="Lavina 30ES7, szlifierka planetarna" loading="lazy"></div>
   <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
   <h3 class="pcard__name"><a href="produkt.html">Lavina 30ES7, szlifierka planetarna</a></h3>
   <div class="pcard__specs"><span class="spec">11 kW</span><span class="spec">Ø 760 mm</span><span class="spec">400 V</span></div>
   <div class="pcard__price"><div class="price__net">78 436,56 zł <span class="price__unit">netto</span></div><div class="price__gross">96 476,97 zł brutto</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p699">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p699">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p699"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article><article class="pcard" data-id="p714" data-brand="Lavina" data-power="" data-ctrl="" data-dia="673" data-net="66725.0" data-s50="1">
   <div class="pcard__media"><img src="https://beton555.com/images/full/6eb92895b4591d5f611fa9994527bb9b.jpg" alt="Lavina 25LES7 szlifierka planetarna" loading="lazy"><span class="badge pcard__badge">START 50%</span></div>
   <p class="pcard__cat">Szlifierki planetarne i jednogłowicowe</p>
   <h3 class="pcard__name"><a href="produkt.html">Lavina 25LES7 szlifierka planetarna</a></h3>
   <div class="pcard__specs"><span class="spec">11 kW</span><span class="spec">Ø 673 mm</span><span class="spec spec--na" title="brak danych w sklepie">—</span></div>
   <div class="pcard__price"><div class="price__net">66 725,00 zł <span class="price__unit">netto</span></div><div class="price__gross">82 071,75 zł brutto</div><div class="pcard__s50">START 50%: dziś <strong>33 362,50 zł</strong> netto, reszta za 60 dni</div></div>
-  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p714">Do koszyka</button><button class="icon-btn" type="button" aria-label="Porównaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
+  <div class="pcard__actions"><button class="btn btn--primary" type="button" data-add="p714">Do koszyka</button><button class="icon-btn" type="button" aria-label="Dodaj do porównania" data-compare="p714"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button></div>
 </article></div>
         <p class="empty" data-empty hidden>Brak produktów dla wybranych filtrów. <button class="link" type="button" data-clear>Wyczyść filtry</button></p>
       </section>

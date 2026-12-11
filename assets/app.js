@@ -29,6 +29,7 @@ window.B555_CATALOG={"p745": {"name": "Szlifierka podwójna planetarna, sterowan
   renderHeader();
 })();
 
+window.B555_SPECS={"p745": {"brand": "TQ Grind", "cat": "Szlifierki planetarne (pilot)", "moc": "15 kW × 2", "dia": "Ø 1400 mm", "zas": "380 V", "ctrl": "Pilot", "old": null}, "p466": {"brand": "Lavina", "cat": "Szlifierki planetarne i jednogłowicowe", "moc": "17 kW", "dia": "Ø 2 × 914 mm", "zas": "Propan", "ctrl": "Samojezdna", "old": null}, "p693": {"brand": "Lavina", "cat": "Szlifierki planetarne i jednogłowicowe", "moc": "11 kW", "dia": null, "zas": "400 V", "ctrl": "Samojezdna", "old": null}, "p767": {"brand": "TQ Grind", "cat": "Szlifierki planetarne (pilot)", "moc": "18,5 kW", "dia": "Ø 835 mm", "zas": "380 V", "ctrl": "Pilot", "old": 58650.0}, "p809": {"brand": "Lavina", "cat": "Szlifierki planetarne (pilot)", "moc": "11 kW", "dia": "Ø 783 mm", "zas": "380 V", "ctrl": "Pilot", "old": null}, "p757": {"brand": "Lavina", "cat": "Szlifierki planetarne (pilot)", "moc": "15 kW", "dia": null, "zas": "380 V", "ctrl": "Pilot", "old": null}, "p778": {"brand": "Lavina", "cat": "Szlifierki planetarne i jednogłowicowe", "moc": "11 kW", "dia": "Ø 673 mm", "zas": "380 V", "ctrl": "Pilot", "old": null}, "p342": {"brand": "Lavina", "cat": "Polerki wysokoobrotowe, pady i akcesoria", "moc": "13,3 kW", "dia": "Ø 965 mm", "zas": "Propan", "ctrl": "Pchana", "old": null}, "p700": {"brand": "Lavina", "cat": "Szlifierki planetarne i jednogłowicowe", "moc": "17,9 kW", "dia": "Ø 783 mm", "zas": null, "ctrl": null, "old": null}, "p699": {"brand": "Lavina", "cat": "Szlifierki planetarne i jednogłowicowe", "moc": "11 kW", "dia": "Ø 760 mm", "zas": "400 V", "ctrl": "Pchana", "old": null}, "p714": {"brand": "Lavina", "cat": "Szlifierki planetarne i jednogłowicowe", "moc": "11 kW", "dia": "Ø 673 mm", "zas": null, "ctrl": null, "old": null}};
 /* Dodawanie do koszyka + panel potwierdzenia */
 (function () {
   var C = window.B555_CATALOG, B = window.B555;
@@ -80,4 +81,118 @@ window.B555_CATALOG={"p745": {"name": "Szlifierka podwójna planetarna, sterowan
     var a = e.target.closest('[data-add-acc]');
     if (a) { add(a.dataset.addAcc, 1); a.textContent = '✓'; a.disabled = true; openDrawer(a.dataset.addAcc); }
   });
+})();
+
+/* Porównywarka: do 4 produktów, zapis w localStorage */
+(function () {
+  var C = window.B555_CATALOG, S = window.B555_SPECS, B = window.B555, MAX = 4, KEY = 'b555-compare', mem = [];
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return mem; } }
+  function save(l) { mem = l; try { localStorage.setItem(KEY, JSON.stringify(l)); } catch (e) {} }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var bar = document.createElement('div');
+  bar.className = 'cmpbar'; bar.setAttribute('aria-live', 'polite');
+  document.body.appendChild(bar);
+
+  function toast(msg) {
+    var t = document.createElement('div'); t.className = 'toast'; t.textContent = msg;
+    document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2600);
+  }
+
+  function render() {
+    var l = load();
+    document.querySelectorAll('[data-cmp-count]').forEach(function (el) { el.textContent = l.length; el.hidden = !l.length; });
+    document.querySelectorAll('[data-compare]').forEach(function (b) {
+      var on = l.indexOf(b.dataset.compare) > -1;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on);
+      var lab = b.querySelector('[data-cmp-label]'); if (lab) lab.textContent = on ? 'W porównaniu (usuń)' : 'Dodaj do porównania';
+    });
+    var onPage = !!document.querySelector('[data-cmp-table]');
+    document.body.classList.toggle('has-cmpbar', !!l.length && !onPage);
+    if (!l.length || onPage) { bar.classList.remove('is-open'); } else {
+      var slots = '';
+      for (var i = 0; i < MAX; i++) {
+        var id = l[i];
+        slots += id ? '<div class="cmpbar__slot"><img src="' + C[id].img + '" alt=""><span>' + esc(C[id].name) + '</span><button type="button" data-cmp-remove="' + id + '" aria-label="Usuń z porównania">×</button></div>'
+                    : '<div class="cmpbar__slot cmpbar__slot--empty">Dodaj produkt</div>';
+      }
+      bar.innerHTML = '<div class="container cmpbar__inner"><strong class="cmpbar__title">Porównanie <span>' + l.length + '/' + MAX + '</span></strong><div class="cmpbar__slots">' + slots + '</div>' +
+        '<div class="cmpbar__actions"><a class="btn btn--primary' + (l.length < 2 ? ' is-disabled' : '') + '" href="porownaj.html">Porównaj (' + l.length + ')</a><button class="link" type="button" data-cmp-clear>Wyczyść</button></div></div>';
+      bar.classList.add('is-open');
+    }
+    if (onPage) renderTable();
+  }
+
+  function renderTable() {
+    var l = load(), box = document.querySelector('[data-cmp-table]'), empty = document.querySelector('[data-cmp-empty]');
+    var diffOnly = (document.querySelector('[data-cmp-diff]') || {}).checked;
+    empty.hidden = !!l.length; box.hidden = !l.length;
+    if (!l.length) { box.innerHTML = ''; return; }
+    var minNet = Math.min.apply(null, l.map(function (id) { return C[id].net; }));
+    var kw = function (id) { var m = (S[id].moc || '').match(/([\d,]+)\s*kW(?:\s*×\s*(\d))?/); return m ? parseFloat(m[1].replace(',', '.')) * (m[2] ? +m[2] : 1) : 0; };
+    var maxKw = Math.max.apply(null, l.map(kw));
+    var na = '<span class="spec--na" title="brak danych w sklepie">brak danych</span>';
+    var rows = [
+      ['Cena netto', function (id) { return '<strong class="' + (l.length > 1 && C[id].net === minNet ? 'cmp__best' : '') + '">' + B.pln(C[id].net) + '</strong>' + (S[id].old ? '<br><s class="muted">' + B.pln(S[id].old) + '</s>' : ''); }, function (id) { return C[id].net; }],
+      ['Cena brutto', function (id) { return B.pln(C[id].gross); }, function (id) { return C[id].gross; }],
+      ['START 50%', function (id) { return C[id].s50 ? 'Tak, dziś ' + B.pln(C[id].net / 2) + ' netto' : 'Nie'; }, function (id) { return !!C[id].s50; }],
+      ['Marka', function (id) { return esc(S[id].brand); }, function (id) { return S[id].brand; }],
+      ['Kategoria', function (id) { return esc(S[id].cat); }, function (id) { return S[id].cat; }],
+      ['Moc silnika', function (id) { return S[id].moc ? '<span class="' + (l.length > 1 && kw(id) === maxKw ? 'cmp__best' : '') + '">' + esc(S[id].moc) + '</span>' : na; }, function (id) { return S[id].moc; }],
+      ['Średnica robocza', function (id) { return S[id].dia ? esc(S[id].dia) : na; }, function (id) { return S[id].dia; }],
+      ['Zasilanie', function (id) { return S[id].zas ? esc(S[id].zas) : na; }, function (id) { return S[id].zas; }],
+      ['Sterowanie', function (id) { return S[id].ctrl ? esc(S[id].ctrl) : na; }, function (id) { return S[id].ctrl; }]
+    ];
+    var head = '<tr><th scope="col"><span class="muted">' + l.length + ' z ' + MAX + ' produktów</span></th>' + l.map(function (id) {
+      return '<th scope="col"><div class="cmp__prod"><button class="cmp__x" type="button" data-cmp-remove="' + id + '" aria-label="Usuń">×</button><img src="' + C[id].img + '" alt=""><a href="produkt.html">' + esc(C[id].name) + '</a>' +
+        '<button class="btn btn--primary btn--block" type="button" data-add="' + id + '">Do koszyka</button></div></th>';
+    }).join('') + (l.length < MAX ? '<th scope="col"><a class="cmp__add" href="lista.html">+ Dodaj maszynę</a></th>' : '') + '</tr>';
+    var body = rows.map(function (r) {
+      var vals = l.map(r[2]), same = vals.every(function (v) { return v === vals[0]; });
+      if (diffOnly && same && l.length > 1) return '';
+      return '<tr class="' + (!same ? 'is-diff' : '') + '"><th scope="row">' + r[0] + '</th>' + l.map(function (id) { return '<td>' + r[1](id) + '</td>'; }).join('') + (l.length < MAX ? '<td></td>' : '') + '</tr>';
+    }).join('');
+    box.innerHTML = '<table class="cmp__table"><thead>' + head + '</thead><tbody>' + body + '</tbody></table>';
+  }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-compare]');
+    if (b) {
+      var l = load(), id = b.dataset.compare, i = l.indexOf(id);
+      if (i > -1) l.splice(i, 1);
+      else if (l.length >= MAX) { toast('Możesz porównać maksymalnie ' + MAX + ' produkty. Usuń jeden z paska na dole.'); return; }
+      else l.push(id);
+      save(l); render(); return;
+    }
+    var r = e.target.closest('[data-cmp-remove]');
+    if (r) { save(load().filter(function (x) { return x !== r.dataset.cmpRemove; })); render(); return; }
+    if (e.target.closest('[data-cmp-clear]')) { save([]); render(); return; }
+    var dis = e.target.closest('.is-disabled');
+    if (dis) { e.preventDefault(); toast('Dodaj jeszcze jeden produkt, żeby porównać.'); }
+  });
+  document.addEventListener('change', function (e) { if (e.target.matches('[data-cmp-diff]')) renderTable(); });
+  render();
+})();
+
+/* Linki do stron spoza zakresu prototypu: komunikat zamiast martwego kliknięcia */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href="#"]');
+  if (!a) return;
+  e.preventDefault();
+  var t = document.querySelector('.toast'); if (t) t.remove();
+  t = document.createElement('div'); t.className = 'toast';
+  t.textContent = 'Ta podstrona nie jest częścią prototypu. Działają: strona główna, lista, karta produktu, porównanie, koszyk i zamówienie.';
+  document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3200);
+});
+
+/* Menu kategorii pod przyciskiem „Produkty”: hover na desktopie, klik i Esc */
+(function () {
+  var m = document.querySelector('[data-megamenu]'); if (!m) return;
+  var btn = m.querySelector('button'), t;
+  function set(o) { m.classList.toggle('is-open', o); btn.setAttribute('aria-expanded', o); }
+  btn.addEventListener('click', function () { set(!m.classList.contains('is-open')); });
+  m.addEventListener('mouseenter', function () { clearTimeout(t); set(true); });
+  m.addEventListener('mouseleave', function () { t = setTimeout(function () { set(false); }, 200); });
+  document.addEventListener('click', function (e) { if (!m.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus(); } });
 })();
